@@ -34,8 +34,6 @@ Predict the output using the testing data and display the predicted results.
 ### predictedCO2 = regr.predict(input_data)
 ### print('Predicted CO2 for the corresponding weight and volume:', predictedCO2)
 ## Output:
-
-### Insert your output
 <img width="1121" height="643" alt="Screenshot 2026-11-25 090241" src="https://github.com/user-attachments/assets/e80d1048-1254-4645-a716-dde126c2b9c0" />
 
 ## Result
